@@ -1,0 +1,50 @@
+# =============================================================================
+# API KEYS TEMPLATE FILE
+# =============================================================================
+# Day la file mau (template) chua cac API keys.
+# Vui long copy vao thu muc config va chinh sua.
+#
+# Huong dan su dung:
+#   1. cp data/keys.template.yaml config/keys.yaml
+#   2. Edit file vua copy, dien API keys thuc te
+#   3. Dat config: export AI_DATA_DIR=config
+#
+# Luu y:
+#   - Chi can dien "name" va "key"
+#   - Cac truong khac (cooldown, failed_count...) se duoc tu dong quan ly
+#   - Khong can tao file state.yaml (se tu dong tao khi chay)
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# PROVIDER CONFIG
+# -----------------------------------------------------------------------------
+# Cau hinh provider va cac API keys.
+# Cu phap:
+#   providers:
+#     <ten_provider>:
+#       - name: <ten_key>
+#         key: <api_key_thuc_te>
+#
+# Vi du cau hinh Google:
+#   providers:
+#     google:
+#       - name: production
+#         key: AIzaSy....................
+#       - name: backup
+#         key: AIzaSy....................
+#
+# Vi du cau hinh OpenAI:
+#   providers:
+#     openai:
+#       - name: main_key
+#         key: sk-.......................
+# -----------------------------------------------------------------------------
+
+providers:
+  google:
+    - name: TODO_THEM_TEN_KEY
+      key: TODO_THEM_API_KEY_TAI_DAY
+    # - name: key2
+    #   key: YOUR_API_KEY_2
+    # - name: backup_key
+    #   key: YOUR_BACKUP_KEY

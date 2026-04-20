@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: Gais-RotateApi
+Version: 0.1.0
+Summary: A lightweight Python package for rotating multiple Google AI Studio API keys with automatic retry and failover.
+Author-email: theanhdev <vn.snowteam.ai@gmail.com>
+License-File: LICENSE
+Requires-Dist: google-genai>=1.0
+Requires-Dist: pyyaml>=6.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Dynamic: license-file

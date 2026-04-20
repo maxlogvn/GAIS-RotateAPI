@@ -1,0 +1,1 @@
+# Data directory - contains template files

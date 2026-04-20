@@ -1,0 +1,30 @@
+[project]
+name = "Gais-RotateApi"
+version = "0.1.0"
+description = "A lightweight Python package for rotating multiple Google AI Studio API keys with automatic retry and failover."
+authors = [
+    { name="theanhdev", email="vn.snowteam.ai@gmail.com" }
+]
+dependencies = [
+    "google-genai>=1.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ai_engine = ["data/keys.template.yaml"]
+
+[tool.pyright]
+venv = ".venv"
+pythonVersion = "3.12"
